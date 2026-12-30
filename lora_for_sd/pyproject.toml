@@ -1,0 +1,26 @@
+[project]
+name = "lora-for-sd"
+version = "0.1.0"
+description = "Educational implementation of LoRA for Stable Diffusion using PyTorch."
+readme = "README.md"
+authors = [
+    { name = "dorz"}
+]
+
+requires-python = ">=3.14"
+dependencies = [
+    "torchvision>=0.29.2",
+    "torch>=0.0.2",
+    "diffusers>=0.43.0",
+    "transformers>=5.27.1",
+    "accelerate>=1.16.0",
+    "ipykernel>=7.4.0",
+    "ipywidgets>=8.1.9",
+]
+
+[tool.uv.build-backend]
+module-name = ["lora", "training", "inference"]
+
+[build-system]
+requires = ["uv_build>=0.12.0,<0.13.0"]
+build-backend = "uv_build"
